@@ -38,9 +38,9 @@ Now the folder is created, we want to put navigate inside it. To do this, simply
 
 # 3) Creating the genesis.json file
 
-We now want to create the genesis file inside the testchain directory. The genesis.json file is essential as it provides the starting point for our private blockchain. To do this, type
+We now want to create the genesis file inside the testchain directory. A genesis.json file is essential as it provides the starting point for our private blockchain. To do this, type
 
-`nano genesis.json`
+`nano customGenesis.json`
 
 Copy this
 
